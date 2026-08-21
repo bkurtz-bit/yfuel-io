@@ -98,7 +98,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   gap:24px;height:66px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;
   letter-spacing:-.02em;font-size:1.0625rem}
-.brand__mark{width:26px;height:26px;flex:none}
+.brand__mark{height:26px;width:auto;flex:none}
 .nav{display:flex;align-items:center;gap:30px}
 .nav a{font-size:.9375rem;color:var(--ink-2);transition:color .16s ease}
 .nav a:hover{color:var(--ink)}
@@ -164,12 +164,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 
 .card--flat:hover{transform:none;box-shadow:none;border-color:var(--line)}
 
-/* brand cards (group site) */
-.brand-card{padding:clamp(28px,3.2vw,38px)}
-.brand-card__top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.brand-card__logo{font-size:1.5rem;letter-spacing:-.03em;font-weight:600}
-.brand-card__logo--yfuel{font-family:"Space Grotesk",var(--font-body);color:#E0491F}
-.brand-card__logo--adcoins{font-family:"Sora",var(--font-body);color:#0E8F87}
 
 /* feature row: sticky media beside scrolling copy */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
