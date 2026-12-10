@@ -178,3 +178,12 @@ svg{display:block}
 .foot{padding-block:30px 40px;display:flex;flex-wrap:wrap;gap:12px 30px;
   justify-content:space-between;align-items:center;color:var(--faint);font-size:.8125rem}
 .foot a:hover{color:var(--accent)}
+
+/* --- yFuel Works additions (Dec 10 2026) -------------------------------- */
+.brand__wm i{font-style:normal;font-weight:400;letter-spacing:.09em;color:var(--accent)}
+.about{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about__img{width:240px;height:240px;border-radius:50%;object-fit:cover;background:var(--panel)}
+.about__p{color:var(--dim);max-width:62ch;margin-bottom:16px}
+.about__link{display:inline-block;margin-top:6px;font-weight:600;border-bottom:2px solid var(--accent);padding-bottom:2px}
+.about__link:hover{color:var(--accent)}
+@media (max-width:700px){.about{grid-template-columns:1fr}.about__img{width:160px;height:160px}}
