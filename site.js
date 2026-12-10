@@ -95,13 +95,13 @@
       fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(data)
+        body: JSON.stringify(Object.assign({ _subject: form.dataset.subject || 'Website enquiry' }, data))
       }).then(function (r) {
         if (!r.ok) throw new Error(r.status);
         form.reset();
-        say('Thanks — we’ll come back to you within one business day.', true);
+        say(form.dataset.success || 'Thanks — we’ll come back to you within one business day.', true);
       }).catch(function () {
-        say('Something went wrong. Email us directly at ' +
+        say((form.dataset.error || 'Something went wrong. Email us directly at ') +
             (form.dataset.mailto || fallbackTo) + '.', false);
       }).finally(function () {
         if (btn) { btn.disabled = false; btn.textContent = label; }
