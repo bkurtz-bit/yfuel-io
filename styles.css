@@ -277,3 +277,12 @@ svg{display:block}
 .foot a{display:inline-flex;align-items:center;min-height:44px}
 .res article{min-height:0}
 .res p{margin-top:0}
+
+/* execution team */
+.exe{background:var(--panel)}
+.exe .split__side .lbl{display:block;margin-bottom:14px;color:var(--accent)}
+.exe__grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.exe__grid div{background:var(--panel);padding:clamp(20px,2.6vw,28px)}
+.exe__grid h3{font-family:var(--display);font-weight:600;font-size:1.15rem;letter-spacing:-.02em}
+.exe__grid p{color:var(--dim);font-size:.9375rem;margin-top:8px}
+@media (max-width:560px){.exe__grid{grid-template-columns:1fr}}
