@@ -165,9 +165,18 @@
     <div class="wrap">
       <div class="sec__head"><h2>Ways to work together</h2></div>
       <div class="ways">
-        <div class="way"><span class="lbl">Monthly</span><h3>CMO advisory</h3><p>Weekly time with the CEO and marketing lead, plan reviews and hiring help.</p><p class="way__fit">Best for teams with marketers who need senior direction.</p></div>
-        <div class="way way--hi"><span class="lbl">6 to 12 weeks</span><h3>Launch project</h3><p>A go to market plan for a new product or market, then hands on through launch.</p><p class="way__fit">Best for a card, wallet, exchange or new country launch.</p></div>
-        <div class="way"><span class="lbl">3 to 6 months</span><h3>Interim CMO</h3><p>I lead the team day to day through a launch or fundraise, then hand over cleanly.</p><p class="way__fit">Best before you hire a permanent CMO.</p></div>
+        <div class="way">
+          <h3><button class="way__btn" type="button" aria-expanded="false" aria-controls="way-1"><span class="lbl">Monthly</span><span class="way__h">CMO advisory</span><span class="way__plus" aria-hidden="true"></span></button></h3>
+          <div class="way__body" id="way-1"><div class="way__in"><div class="way__pad"><p>Weekly time with the CEO and marketing lead, plan reviews and hiring help.</p><ul class="way__list"><li>A weekly call with the CEO and your marketing lead</li><li>Reviews of plans, budgets and agency work</li><li>Help hiring and shaping the marketing team</li></ul><p class="way__fit">Best for teams with marketers who need senior direction.</p></div></div></div>
+        </div>
+        <div class="way way--hi">
+          <h3><button class="way__btn" type="button" aria-expanded="false" aria-controls="way-2"><span class="lbl">6 to 12 weeks</span><span class="way__h">Launch project</span><span class="way__plus" aria-hidden="true"></span></button></h3>
+          <div class="way__body" id="way-2"><div class="way__in"><div class="way__pad"><p>A go to market plan for a new product or market, then hands on through launch.</p><ul class="way__list"><li>Audience, positioning and the core message</li><li>A launch plan with channels, budget and targets</li><li>Hands on through launch day and the weeks after</li></ul><p class="way__fit">Best for a card, wallet, exchange or new country launch.</p></div></div></div>
+        </div>
+        <div class="way">
+          <h3><button class="way__btn" type="button" aria-expanded="false" aria-controls="way-3"><span class="lbl">3+ months</span><span class="way__h">Interim CMO</span><span class="way__plus" aria-hidden="true"></span></button></h3>
+          <div class="way__body" id="way-3"><div class="way__in"><div class="way__pad"><p>I lead the team day to day through a launch or fundraise, then hand over cleanly.</p><ul class="way__list"><li>I run the marketing team and its weekly plan</li><li>Budget, agencies and reporting to the founders and board</li><li>Help hiring your permanent CMO, then a clean handover</li></ul><p class="way__fit">Best before you hire a permanent CMO.</p></div></div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -262,5 +271,13 @@
 </footer>
 
 <script src="site.js" defer></script>
+<script>
+/* Ways to work together: + boxes open their details (yfuel only). */
+(function(){var r=document.documentElement;r.classList.add('way-js');
+document.querySelectorAll('.way__btn').forEach(function(b){b.addEventListener('click',function(){
+var open=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(open));
+b.closest('.way').classList.toggle('is-open',open);});});})();
+</script>
+
 </body>
 </html>
